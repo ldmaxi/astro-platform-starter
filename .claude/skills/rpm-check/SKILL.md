@@ -14,6 +14,7 @@ description: Calculates estimated YouTube channel monthly earnings using an RPM 
 | Kids / animation | $1–$3 | $2 |
 | General/unclear niche | $2–$6 | $4 |
 | Firearms / gun collecting & reviews | $2–$4 | $3 |
+| Luxury watches / high-end goods reviews & commentary | $4–$8 | $6 |
 
 ## Formula
 Use Social Blade's "Last 30 days" views total (pasted in by user) ÷ 1000 × midpoint RPM = estimated monthly earnings.
